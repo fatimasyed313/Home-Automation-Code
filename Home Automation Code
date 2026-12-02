@@ -1,0 +1,105 @@
+
+# HOME AUTOMATION APP
+# Beginner Python Project
+
+print("================================")
+print("       HOME AUTOMATION APP")
+print("================================")
+
+# Appliance status
+light = "OFF"
+fan = "OFF"
+ac = "OFF"
+door = "CLOSED"
+
+# Main menu
+while True:
+
+    print("\n====== HOME CONTROL MENU ======")
+
+    print("1. Turn ON Light")
+    print("2. Turn OFF Light")
+
+    print("3. Turn ON Fan")
+    print("4. Turn OFF Fan")
+
+    print("5. Turn ON AC")
+    print("6. Turn OFF AC")
+
+    print("7. Open Main Door")
+    print("8. Close Main Door")
+
+    print("9. Check All Appliance Status")
+    print("10. Exit")
+
+    # Get user choice
+    choice = input("\nEnter your choice (1-10): ")
+
+    # Light control
+    if choice == "1":
+
+        light = "ON"
+        print("Light is turned ON! 💡")
+
+    elif choice == "2":
+
+        light = "OFF"
+        print("Light is turned OFF!")
+
+    # Fan control
+    elif choice == "3":
+
+        fan = "ON"
+        print("Fan is turned ON! 🌀")
+
+    elif choice == "4":
+
+        fan = "OFF"
+        print("Fan is turned OFF!")
+
+    # AC control
+    elif choice == "5":
+
+        ac = "ON"
+        print("Air Conditioner is ON! ❄️")
+
+    elif choice == "6":
+
+        ac = "OFF"
+        print("Air Conditioner is OFF!")
+
+    # Door control
+    elif choice == "7":
+
+        door = "OPEN"
+        print("Main Door is OPEN! 🚪")
+
+    elif choice == "8":
+
+        door = "CLOSED"
+        print("Main Door is CLOSED!")
+
+    # Appliance status
+    elif choice == "9":
+
+        print("\n===== APPLIANCE STATUS =====")
+
+        print("Light:", light)
+        print("Fan:", fan)
+        print("Air Conditioner:", ac)
+        print("Main Door:", door)
+
+    # Exit application
+    elif choice == "10":
+
+        print("\nThank you for using")
+        print("HOME AUTOMATION APP!")
+        print("Goodbye! 👋")
+
+        break
+
+    # Invalid choice
+    else:
+
+        print("Invalid choice! Please try again.")
+
